@@ -37,5 +37,5 @@ const tripSchema = new mongoose.Schema({
   }
 });
 
-// So IMPORTANT: collection name must be 'trips'
+// So IMPORTANT: i need collection name to be 'trips'
 mongoose.model('trips', tripSchema);

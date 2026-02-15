@@ -46,7 +46,7 @@ const connect = () => {
 
 connect();
 
-// Import schema
+// Import scheemasa
 require('./travlr');
 
 module.exports = mongoose;
