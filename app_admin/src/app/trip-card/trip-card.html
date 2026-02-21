@@ -1,0 +1,35 @@
+<div class="card h-100">
+  <div class="card-header fw-semibold">
+    {{ trip?.name }}
+  </div>
+
+  <img
+    class="card-img-top"
+    [src]="'/assets/images/' + (trip?.image || '')"
+    alt="trip thumbnail"
+  />
+
+  <div class="card-body">
+    <h5 class="card-title">
+      {{ trip?.resort }}
+    </h5>
+
+    <p class="card-subtitle mt-3 mb-3 text-muted">
+      {{ trip?.length }} only {{ trip?.perPerson }} per person
+    </p>
+
+    <p class="card-text">
+      {{ trip?.description }}
+    </p>
+  </div>
+
+  <!-- ✅ UPDATED FOOTER -->
+  <div class="card-footer text-center">
+    <a
+      class="btn btn-primary"
+      [routerLink]="['/admin/edit', trip?._id]"
+    >
+      Edit
+    </a>
+  </div>
+</div>
